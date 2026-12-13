@@ -8,7 +8,7 @@
     --bg: #ffffff;                 /* page background */
     --card: #f8fafc;               /* soft card background */
     --border: #e5e7eb;             /* subtle borders */
-    --anchor-offset: 88px;         /* space for sticky header when jumping to anchors */
+    --anchor-offset: 4.25rem;      /* space for sticky header when jumping to anchors */
     color-scheme: light;           /* form controls, scrollbars, etc. */
   }
   
@@ -109,7 +109,9 @@
   p{ margin: .5rem 0 1rem; }
   
   /* Nicer anchor landings under the sticky header */
-  section{ scroll-margin-top: var(--anchor-offset); }
+  section, h2[id]{ scroll-margin-top: var(--anchor-offset); }
+
+  #papers ~ ol > li + li{ margin-top: .75rem; }
   
   /* Publications list “cards” */
   ol.pubs{ padding-left: 1.25rem; }
